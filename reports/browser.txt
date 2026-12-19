@@ -1,0 +1,20 @@
+Page status {
+  state: 'complete',
+  bridge: true,
+  error: ''
+}
+Android bridge mock {
+  title: 'سامانه هوشمند نوسان‌گیری رمزارز | نوبیتکس v7.9.22',
+  shortcut: 'مخفی‌کردن اعلان پایش',
+  visible: true,
+  test: false
+} []
+Permission shortcut events: [ 'settings' ]
+Page status { state: 'complete', menu: '', error: '' }
+Web {
+  title: 'سامانه هوشمند نوسان‌گیری رمزارز | نوبیتکس v7.9.22',
+  shortcut: null,
+  visible: false,
+  test: true
+} []
+Mobile layout passed in Chromium with simulated bridge and web mode. No Android device involved.
